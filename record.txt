@@ -1,0 +1,50 @@
+
+
+----------- 2025-06-28 15:53:22.886522 - SQL DML | Total: 15 | Easy: 5 | Medium: 4 | Hard: 6 -----------
+### Difficulty: Easy
+**Q:** What does SQL stand for?
+**A:** SQL stands for Structured Query Language.
+
+**Q:** What is DML in SQL?
+**A:** DML stands for Data Manipulation Language. It is used for accessing and manipulating data in a database. DML commands include SELECT, INSERT, UPDATE, and DELETE.
+
+**Q:** What is the purpose of the SELECT command in SQL?
+**A:** The SELECT command in SQL is used to select data from a database. The data returned is stored in a result table, called the result-set.
+
+**Q:** What does the INSERT command do in SQL?
+**A:** The INSERT command in SQL is used to insert new data into a database.
+
+**Q:** What is the function of the DELETE command in SQL?
+**A:** The DELETE command in SQL is used to delete existing records in a database.
+
+### Difficulty: Medium
+**Q:** How do you update data in a SQL database?
+**A:** You can update data in a SQL database using the UPDATE command. For example, `UPDATE table_name SET column1 = value1, column2 = value2 WHERE condition;`.
+
+**Q:** How can you delete specific rows from a table in SQL?
+**A:** You can delete specific rows from a table in SQL using the DELETE command with a WHERE clause. For example, `DELETE FROM table_name WHERE condition;`.
+
+**Q:** How do you use the SELECT command to retrieve specific columns from a table?
+**A:** You can use the SELECT command to retrieve specific columns from a table by specifying the column names after the SELECT keyword. For example, `SELECT column1, column2 FROM table_name;`.
+
+**Q:** How can you insert data into specific columns of a table in SQL?
+**A:** You can insert data into specific columns of a table in SQL using the INSERT INTO command with column names specified. For example, `INSERT INTO table_name (column1, column2) VALUES (value1, value2);`.
+
+### Difficulty: Hard
+**Q:** How can you select and display unique records from a table in SQL?
+**A:** You can select and display unique records from a table in SQL using the DISTINCT keyword with the SELECT command. For example, `SELECT DISTINCT column1, column2 FROM table_name;`.
+
+**Q:** How can you update multiple rows of a table in SQL?
+**A:** You can update multiple rows of a table in SQL using the UPDATE command with a WHERE clause that matches multiple rows. For example, `UPDATE table_name SET column1 = value1, column2 = value2 WHERE condition;`.
+
+**Q:** How can you delete all rows from a table without deleting the table itself in SQL?
+**A:** You can delete all rows from a table without deleting the table itself in SQL using the DELETE command without a WHERE clause. For example, `DELETE FROM table_name;`.
+
+**Q:** How can you select data from a table where a column value starts with a specific string in SQL?
+**A:** You can select data from a table where a column value starts with a specific string in SQL using the SELECT command with a WHERE clause and the LIKE keyword. For example, `SELECT * FROM table_name WHERE column1 LIKE 'value%';`.
+
+**Q:** How can you select data from a table where a column value is within a range in SQL?
+**A:** You can select data from a table where a column value is within a range in SQL using the SELECT command with a WHERE clause and the BETWEEN keyword. For example, `SELECT * FROM table_name WHERE column1 BETWEEN value1 AND value2;`.
+
+**Q:** How can you insert data into a table from another table in SQL?
+**A:** You can insert data into a table from another table in SQL using the INSERT INTO SELECT command. For example, `INSERT INTO table1 (column1, column2) SELECT column1, column2 FROM table2 WHERE condition;`.
